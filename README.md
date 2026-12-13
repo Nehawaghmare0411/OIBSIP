@@ -1,6 +1,6 @@
 # Oasis-Infobyte-Data-Analytics-Internship-Projects
-1.Data Cleaning
-This project is intended to focus on preparing raw data for analysis. The work includes checking missing values, identifying duplicate records, handling incorrect or incomplete values, and preparing a cleaner dataset.
+ 1.Data Cleaning
+ This project is intended to focus on preparing raw data for analysis. The work includes checking missing values, identifying duplicate records, handling incorrect or incomplete values, and preparing a cleaner   dataset.
 
 2. Retail Sales Analysis
 For this project, I worked with a retail sales dataset to understand sales performance and customer purchasing patterns.I explored the data using Python and Pandas and created visualisations to understand:
